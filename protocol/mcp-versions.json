@@ -1,0 +1,18 @@
+{
+  "supported_versions": [
+    "2024-11-05",
+    "2025-03-26",
+    "2025-06-18",
+    "2025-11-25",
+    "2026-07-28"
+  ],
+  "legacy_through": "2025-11-25",
+  "modern_from": "2026-07-28",
+  "handshake": {
+    "legacy": "initialize",
+    "modern": "server/discover plus per-request _meta.protocolVersion"
+  },
+  "transports": ["stdio-ndjson", "stdio-content-length"],
+  "jsonrpc_batch": true,
+  "unsupported_version_error_code": -32022
+}
