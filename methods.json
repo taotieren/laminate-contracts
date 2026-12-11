@@ -2,6 +2,8 @@
   "methods": [
     { "name": "initialize", "risk": "read_only" },
     { "name": "capabilities", "risk": "read_only" },
+    { "name": "doctor", "risk": "read_only" },
+    { "name": "netlist_validate", "risk": "read_only" },
     { "name": "health", "risk": "read_only" },
     { "name": "project_info", "risk": "read_only" },
     { "name": "netlist_export", "risk": "export" },
