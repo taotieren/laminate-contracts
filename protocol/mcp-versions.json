@@ -27,7 +27,7 @@
     "cache_scope": "public",
     "ttl_ms": 3600000
   },
-  "transports": ["stdio-ndjson", "stdio-content-length"],
+  "transports": ["stdio-ndjson", "stdio-content-length", "http-post-json"],
   "jsonrpc_batch": true,
   "unsupported_version_error_code": -32022
 }
