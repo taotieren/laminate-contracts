@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://laminate.local/schemas/thermal-input.schema.json",
+  "title": "LaminateThermalInput",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "source",
+    "input_hash",
+    "ambient_c",
+    "nodes",
+    "warnings"
+  ],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "source": { "type": "string" },
+    "input_hash": { "type": "integer" },
+    "ambient_c": { "type": "number" },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["reference", "x", "y", "power_w"],
+        "properties": {
+          "reference": { "type": "string" },
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "power_w": { "type": "number" }
+        }
+      }
+    },
+    "warnings": { "type": "array", "items": { "type": "string" } }
+  }
+}
