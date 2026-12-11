@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://laminate.local/schemas/command-envelope.schema.json",
+  "title": "LaminateCommandEnvelope",
+  "type": "object",
+  "required": ["schema_version", "id", "command", "params"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "id": { "type": "string" },
+    "command": { "type": "string", "enum": ["health", "project_info", "netlist_export"] },
+    "params": { "type": "object" },
+    "dry_run": { "type": "boolean", "default": false }
+  }
+}
