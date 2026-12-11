@@ -10,6 +10,7 @@
     "missing_in_pcb",
     "missing_in_schematic",
     "mismatched_pins",
+    "accepted_pin_swaps",
     "net_differences",
     "warnings"
   ],
@@ -32,6 +33,7 @@
         }
       }
     },
+    "accepted_pin_swaps": { "type": "array", "items": { "type": "string" } },
     "net_differences": {
       "type": "array",
       "items": {
