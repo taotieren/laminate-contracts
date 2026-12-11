@@ -7,7 +7,7 @@
   "properties": {
     "schema_version": { "type": "string" },
     "id": { "type": "string" },
-    "command": { "type": "string", "enum": ["health", "project_info", "netlist_export"] },
+    "command": { "type": "string", "enum": ["health", "project_info", "netlist_export", "pcb_netlist_export"] },
     "params": { "type": "object" },
     "dry_run": { "type": "boolean", "default": false }
   }
