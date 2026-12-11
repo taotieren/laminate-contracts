@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://laminate.local/schemas/verification-report.schema.json",
+  "title": "LaminateVerificationReport",
+  "type": "object",
+  "required": ["schema_version", "source", "violations", "passed"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "source": { "type": "string" },
+    "passed": { "type": "boolean" },
+    "violations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["rule", "severity", "subject", "message"],
+        "properties": {
+          "rule": { "type": "string" },
+          "severity": { "type": "string", "enum": ["error", "warning", "info"] },
+          "subject": { "type": "string" },
+          "message": { "type": "string" }
+        }
+      }
+    }
+  }
+}

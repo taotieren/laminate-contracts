@@ -7,6 +7,7 @@
     { "name": "thermal_input", "risk": "read_only" },
     { "name": "thermal_profile", "risk": "read_only" },
     { "name": "cad_export", "risk": "export" },
+    { "name": "verify_thermal", "risk": "read_only" },
     { "name": "health", "risk": "read_only" },
     { "name": "project_info", "risk": "read_only" },
     { "name": "netlist_export", "risk": "export" },
