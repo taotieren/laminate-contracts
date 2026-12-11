@@ -6,11 +6,26 @@
     "2025-11-25",
     "2026-07-28"
   ],
+  "preferred_version": "2026-07-28",
+  "preferred_reason": "EasyEDA Pro MCP ecosystem uses @modelcontextprotocol/server v2, which implements the 2026-07-28 spec",
   "legacy_through": "2025-11-25",
   "modern_from": "2026-07-28",
   "handshake": {
     "legacy": "initialize",
     "modern": "server/discover plus per-request _meta.protocolVersion"
+  },
+  "modern_metadata": {
+    "location": "params._meta",
+    "version_key": "io.modelcontextprotocol/protocolVersion",
+    "client_info_key": "io.modelcontextprotocol/clientInfo",
+    "client_capabilities_key": "io.modelcontextprotocol/clientCapabilities",
+    "server_info_key": "io.modelcontextprotocol/serverInfo"
+  },
+  "discovery": {
+    "method": "server/discover",
+    "result_type": "complete",
+    "cache_scope": "public",
+    "ttl_ms": 3600000
   },
   "transports": ["stdio-ndjson", "stdio-content-length"],
   "jsonrpc_batch": true,
