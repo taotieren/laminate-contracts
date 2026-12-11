@@ -16,7 +16,19 @@
           "id": { "type": "string" },
           "reference": { "type": ["string", "null"] },
           "x": { "type": ["number", "null"] },
-          "y": { "type": ["number", "null"] }
+          "y": { "type": ["number", "null"] },
+          "pins": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["number", "x", "y"],
+              "properties": {
+                "number": { "type": "string" },
+                "x": { "type": "number" },
+                "y": { "type": "number" }
+              }
+            }
+          }
         }
       }
     },
@@ -24,10 +36,21 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["name", "labels"],
+        "required": ["name", "labels", "pins"],
         "properties": {
           "name": { "type": "string" },
-          "labels": { "type": "array", "items": { "type": "string" } }
+          "labels": { "type": "array", "items": { "type": "string" } },
+          "pins": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["component", "pin"],
+              "properties": {
+                "component": { "type": "string" },
+                "pin": { "type": "string" }
+              }
+            }
+          }
         }
       }
     },
