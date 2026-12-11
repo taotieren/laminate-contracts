@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://laminate.local/schemas/netlist-diff.schema.json",
+  "title": "LaminateNetlistDiff",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "schematic",
+    "pcb",
+    "missing_in_pcb",
+    "missing_in_schematic",
+    "mismatched_pins",
+    "net_differences",
+    "warnings"
+  ],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "schematic": { "type": "string" },
+    "pcb": { "type": "string" },
+    "missing_in_pcb": { "type": "array", "items": { "type": "string" } },
+    "missing_in_schematic": { "type": "array", "items": { "type": "string" } },
+    "mismatched_pins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["reference", "pin"],
+        "properties": {
+          "reference": { "type": "string" },
+          "pin": { "type": "string" },
+          "schematic_net": { "type": ["string", "null"] },
+          "pcb_net": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "net_differences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "only_in_schematic", "only_in_pcb"],
+        "properties": {
+          "name": { "type": "string" },
+          "only_in_schematic": { "type": "array", "items": { "type": "string" } },
+          "only_in_pcb": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "warnings": { "type": "array", "items": { "type": "string" } }
+  }
+}

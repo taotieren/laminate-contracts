@@ -5,6 +5,7 @@
     { "name": "health", "risk": "read_only" },
     { "name": "project_info", "risk": "read_only" },
     { "name": "netlist_export", "risk": "export" },
-    { "name": "pcb_netlist_export", "risk": "export" }
+    { "name": "pcb_netlist_export", "risk": "export" },
+    { "name": "netlist_diff", "risk": "read_only" }
   ]
 }
