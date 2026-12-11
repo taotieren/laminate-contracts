@@ -5,6 +5,8 @@
     { "name": "doctor", "risk": "read_only" },
     { "name": "netlist_validate", "risk": "read_only" },
     { "name": "thermal_input", "risk": "read_only" },
+    { "name": "thermal_profile", "risk": "read_only" },
+    { "name": "cad_export", "risk": "export" },
     { "name": "health", "risk": "read_only" },
     { "name": "project_info", "risk": "read_only" },
     { "name": "netlist_export", "risk": "export" },
